@@ -7,7 +7,7 @@
     "web": {
       "bundler": "metro",
       "output": "static",
-      "favicon": ".src/assets/favicon.png"
+      "favicon": "src/assets/favicon.png"
     },
     "plugins": [
       "expo-router",
@@ -28,10 +28,10 @@
       "tsconfigPaths": true
     },
     "orientation": "portrait",
-    "icon": ".src/assets/icon.png",
+    "icon": "src/assets/icon.png",
     "userInterfaceStyle": "dark",
     "splash": {
-      "image": ".src/assets/splash.png",
+      "image": "src/assets/splash.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
@@ -41,15 +41,15 @@
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.itzyashh.liveStreamingApp",
-      "googleServicesFile": "./firebase/liveStreamingAppInfo.plist"
+      "googleServicesFile": "/firebase/liveStreamingAppInfo.plist"
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": ".src/assets/adaptive-icon.png",
+        "foregroundImage": "src/assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
       "package": "com.itzyashh.liveStreamingApp",
-      "googleServicesFile": "./firebase/liveStreamingAppsettings.json"
+      "googleServicesFile": "/firebase/liveStreamingAppsettings.json"
     }
   }
 }
