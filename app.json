@@ -14,6 +14,7 @@
       "expo-web-browser",
       "@react-native-firebase/app",
       "@react-native-firebase/auth",
+      "@react-native-google-signin/google-signin",
       [
         "expo-build-properties",
         {
@@ -32,8 +33,8 @@
     "userInterfaceStyle": "dark",
     "splash": {
       "image": "src/assets/splash.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "resizeMode": "cover",
+      "backgroundColor": "#000000"
     },
     "assetBundlePatterns": [
       "**/*"
@@ -41,7 +42,7 @@
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.itzyashh.liveStreamingApp",
-      "googleServicesFile": "/firebase/liveStreamingAppInfo.plist"
+      "googleServicesFile": "./firebase/liveStreamingAppInfo.plist"
     },
     "android": {
       "adaptiveIcon": {
@@ -49,7 +50,7 @@
         "backgroundColor": "#ffffff"
       },
       "package": "com.itzyashh.liveStreamingApp",
-      "googleServicesFile": "/firebase/liveStreamingAppsettings.json"
+      "googleServicesFile": "./firebase/liveStreamingAppsettings.json"
     }
   }
 }
