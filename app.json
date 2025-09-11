@@ -3,7 +3,7 @@
     "name": "liveStreamingApp",
     "slug": "liveStreamingApp",
     "version": "1.0.0",
-    "scheme": "liveStreamingApp",
+    "scheme": "livestreamingapp",
     "web": {
       "bundler": "metro",
       "output": "static",
