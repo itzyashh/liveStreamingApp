@@ -30,7 +30,7 @@
     },
     "orientation": "portrait",
     "icon": "src/assets/icon.png",
-    "userInterfaceStyle": "dark",
+    "userInterfaceStyle": "automatic",
     "splash": {
       "image": "src/assets/splash.png",
       "resizeMode": "cover",
@@ -41,10 +41,12 @@
     ],
     "ios": {
       "supportsTablet": true,
+      "userInterfaceStyle": "automatic",
       "bundleIdentifier": "com.itzyashh.liveStreamingApp",
       "googleServicesFile": "./firebase/liveStreamingAppInfo.plist"
     },
     "android": {
+      "userInterfaceStyle": "automatic",
       "adaptiveIcon": {
         "foregroundImage": "src/assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
